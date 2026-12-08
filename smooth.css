@@ -1,0 +1,8 @@
+.noise{display:none!important}
+body{background:
+radial-gradient(ellipse 70% 48% at 50% -12%,rgba(45,92,190,.34),transparent 70%),
+radial-gradient(ellipse 45% 36% at 8% 28%,rgba(101,58,190,.18),transparent 72%),
+radial-gradient(ellipse 42% 38% at 94% 62%,rgba(26,166,198,.14),transparent 74%),
+linear-gradient(180deg,#070a12 0%,#04060b 46%,#070812 100%)}
+.glass{box-shadow:inset 0 1px 0 rgba(255,255,255,.11),inset 0 -1px 0 rgba(255,255,255,.025),0 30px 90px rgba(0,0,0,.38)}
+
